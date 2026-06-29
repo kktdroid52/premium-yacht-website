@@ -31,6 +31,18 @@
 
 ---
 
+
+## 📸 Preview
+
+![Preview](127.0.0.1_5500_index.html.png)
+---
+
+## 🌍 Live Demo
+
+click it - https://premium-yacht-website.vercel.app/
+
+---
+
 ## 🛠️ Tech Stack
 
 | Technology | Usage |
@@ -104,17 +116,6 @@ http://localhost:5173
 npm run build
 ```
 
----
-
-## 📸 Preview
-
-> Add screenshots here after deployment.
-
----
-
-## 🌍 Live Demo
-
-Coming Soon...
 
 ---
 
