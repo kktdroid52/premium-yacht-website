@@ -1,16 +1,137 @@
-# React + Vite
+# 🚀 Premium Yacht Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+<p align="center">
 
-Currently, two official plugins are available:
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+<img src="https://img.shields.io/badge/Responsive-Yes-success?style=for-the-badge">
+<img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge">
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+</p>
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📖 Overview
 
-## Expanding the Oxlint configuration
+**Premium Yacht Website** is a modern, responsive, and interactive web application built using **React** and **Vite**. It offers a clean user experience, fast performance, and a component-based architecture, making it easy to maintain and extend.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+---
+
+## ✨ Features
+
+- ⚛️ Built with React
+- ⚡ Lightning-fast Vite development
+- 🎨 Modern UI/UX
+- 📱 Fully Responsive Design
+- 🔥 Interactive Components
+- 🚀 Fast Loading Performance
+- 🧩 Reusable Component Architecture
+- 🌐 Cross-Browser Compatible
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Usage |
+|------------|-------|
+| ⚛️ React | Frontend Framework |
+| ⚡ Vite | Build Tool |
+| 🟨 JavaScript | Programming Language |
+| 🎨 CSS3 | Styling |
+| 🌐 HTML5 | Structure |
+
+---
+
+## 📂 Folder Structure
+
+```text
+your-project/
+│
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── App.jsx
+│   └── main.jsx
+│
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+---
+
+## 🚀 Getting Started
+
+### Clone the repository
+
+```bash
+git clone https://github.com/kktdroid52/REPOSITORY_NAME.git
+```
+
+### Go to the project folder
+
+```bash
+cd REPOSITORY_NAME
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Run locally
+
+```bash
+npm run dev
+```
+
+Open:
+
+```
+http://localhost:5173
+```
+
+*(If 5173 is busy, Vite automatically chooses another port.)*
+
+---
+
+## 📦 Production Build
+
+```bash
+npm run build
+```
+
+---
+
+## 📸 Preview
+
+> Add screenshots here after deployment.
+
+---
+
+## 🌍 Live Demo
+
+Coming Soon...
+
+---
+
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome!
+
+---
+
+## 👨‍💻 Author
+
+**Alex**
+
+GitHub: https://github.com/kktdroid52
+
+---
+
+## ⭐ Show your support
+
+If you like this project, please consider giving it a ⭐ on GitHub!
