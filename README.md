@@ -126,7 +126,7 @@ Contributions, issues, and feature requests are welcome!
 
 ## 👨‍💻 Author
 
-**Alex**
+**kktdroid52**
 
 GitHub: https://github.com/kktdroid52
 
