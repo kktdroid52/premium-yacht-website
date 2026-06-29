@@ -34,7 +34,9 @@
 
 ## 📸 Preview
 
-![Preview](127.0.0.1_5500_index.html.png)
+![Preview1]({1AE6E222-2F9B-463A-B00B-06EAB8D63528}.png)
+---
+![Preview2]({29CDBE91-35C6-4922-A80D-FDC5EC322450}.png)
 ---
 
 ## 🌍 Live Demo
