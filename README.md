@@ -67,13 +67,13 @@ your-project/
 ### Clone the repository
 
 ```bash
-git clone https://github.com/kktdroid52/REPOSITORY_NAME.git
+git clone https://github.com/kktdroid52/Premium-Yacht-Website.git
 ```
 
 ### Go to the project folder
 
 ```bash
-cd REPOSITORY_NAME
+cd Premium-Yacht-Website
 ```
 
 ### Install dependencies
